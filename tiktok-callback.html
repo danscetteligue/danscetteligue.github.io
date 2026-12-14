@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Connexion TikTok - Dans Cette Ligue</title>
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;line-height:1.6}</style></head><body>
+<h1>Connexion TikTok</h1>
+<p id="m">Retour vers l'outil sur ton ordinateur…</p>
+<script>
+// Page de retour OAuth : renvoie le code vers l'outil local (port 8765) qui attend sur l'ordinateur du créateur.
+if (location.search) { location.replace('http://localhost:8765/tiktok' + location.search); }
+else { document.getElementById('m').textContent = "Page de retour de connexion TikTok de l'outil interne danscetteligue."; }
+</script>
+<p><a href="index.html">Accueil</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</body></html>
